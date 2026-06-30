@@ -1,2 +1,2 @@
 print("employment managment system")
-print("employee login")
+print("admin login")
