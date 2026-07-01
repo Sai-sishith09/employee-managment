@@ -1,2 +1,1 @@
-print("employment managment system")
-print("admin login")
+print("employee dashboard")
